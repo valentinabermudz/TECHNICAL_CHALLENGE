@@ -60,10 +60,10 @@ def main():
             discarded += 1
             continue
         
-        # Contamos las correcciones realizadas durante la limpieza
+        # Contamos los episodios corregidos durante la limpieza
         if (str(episode["SeasonNumber"]) != str(cleaned["SeasonNumber"]) or
             str(episode["EpisodeNumber"]) != str(cleaned["EpisodeNumber"]) or not
-            episode["EpisodeTitle"].strip() or
+            cleaned["EpisodeTitle"] == "Untitled Episode" or
             cleaned["AirDate"] == "Unknown"
         ):
             corrected += 1
@@ -76,8 +76,8 @@ def main():
     total_output = stats["finals"]
 
     write_csv(final_episodes, OUTPUT_FILE)
-
     generate_report(total_input, total_output, discarded, corrected, duplicates)
+
 
 if __name__ == "__main__":
     main()

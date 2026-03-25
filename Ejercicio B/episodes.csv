@@ -4,8 +4,8 @@ Breaking Bad,1,2,Cat's in the Bag,2008-01-27
 Breaking Bad,1,2,,
 breaking bad,1,2,cats in the bag,2008-01-27
 ,2,3,Some Episode,2020-01-01
-The Office,one,1,Diversity Day,2005-03-29
 The Office,1,1,Diversity Day,
+The Office,one,1,Diversity Day,2005-03-29
 The Office,0,0,,
 The Office,1,3.5,Health Care,2005-04-05
 Stranger Things,2,,-1,not a date
@@ -13,4 +13,4 @@ Stranger Things,0,7,The Bathtub,2017-05-04
 stranger things,0,7,the bathtub,
 Lost,,4,Walkabout,2004-10-13
 Lost,-1,4,Walkabout,2004-10-13
-Lost,1,,,,
+Lost,1,,,

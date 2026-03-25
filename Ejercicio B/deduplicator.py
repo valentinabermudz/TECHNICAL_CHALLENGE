@@ -9,14 +9,9 @@ def get_keys(episode):
     episode_num = episode["EpisodeNumber"]
     title = normalize_text(episode["EpisodeTitle"])
 
-    keys = [(series, season_num, episode_num)]
-    
-    if season_num == 0:
-        keys.append((series, 0, episode_num, title))
-    if episode_num == 0:
-        keys.append((series, season_num, 0, title))
-
-    return keys
+    return [(series, season_num, episode_num), 
+            (series, 0, episode_num, title),
+            (series, season_num, 0, title)]
 
 
 def best_episode(ep1, ep2):
